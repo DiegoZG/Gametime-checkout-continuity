@@ -1,0 +1,14 @@
+{
+  "name": "gametime-checkout-continuity",
+  "version": "1.0.0",
+  "description": "Checkout-continuity prototype: resume a Gametime checkout across web and mobile without duplicate orders, stale inventory, or hidden price changes.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
